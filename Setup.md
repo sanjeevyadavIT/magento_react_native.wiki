@@ -42,6 +42,8 @@
 
    ![Step 10](./images/user/10.png)
 
+<hr/>
+
 ### 2. Setup new CMS block in Magento Admin which will be used in MageCart HomePage
 
 1. *goto* Content > Blocks
@@ -65,6 +67,8 @@
 5. Remember the id of this newly created CMS block
 
    ![Step 5](./images/cms_block/5.png)
+
+<hr/>
 
 ### 3. Installing
 
