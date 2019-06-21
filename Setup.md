@@ -2,6 +2,8 @@
 
 1. *goto* System > User Roles
 
+   ![Step 1](./images/user/1.png)
+
 2. Click on `Add New Role` button
 
 3. Enter role name (Ex. Mobile) in 'Role Info' tab
