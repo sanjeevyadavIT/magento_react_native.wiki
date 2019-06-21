@@ -52,7 +52,7 @@
 
    ![Step 2](./images/cms_block/2.png)
 
-3. Put your config inside `Content` section ([config sample](src/config/cms_block_config.json))
+3. Put your config inside `Content` section ([config sample](https://github.com/alexakasanjeev/magento_react_native/blob/develop/src/config/cms_block_config.json))
 
    ![Step 3](./images/cms_block/3.png)
 
