@@ -1,46 +1,38 @@
-> Increase the zoom level of the browser to see images clearly.
+### 1. Create new integration token in Magento Admin to receive store data in API
 
-### 1. Create new user in Magento Admin to receive store data in API
+1. *goto* System > integrations
 
-1. *goto* System > User Roles
+   ![Step 1](./images/integrations/1.png)
 
-   ![Step 1](./images/user/1.png)
+2. Click on `Add New integration` button to display the New Integration page.
 
-2. Click on `Add New Role` button
+   ![Step 2](./images/integrations/2.png)
 
-   ![Step 2](./images/user/2.png)
+3. Enter a unique name for the integration in the Name field. Then enter your admin password in the Your Password field.
 
-3. Enter role name (Ex. Mobile) in 'Role Info' tab
+   ![Step 3](./images/integrations/3.png)
 
-   ![Step 3](./images/user/3.png)
+4. Select Resource Access to 'All' under 'API' tab
 
-4. Select Resource Access to 'All' under 'Role Resource' tab
+   ![Step 4](./images/integrations/4.png)
 
-   ![Step 4](./images/user/4.png)
+5. Click Save to save your changes and return to the integrations page.
 
-5. Save Role
+   ![Step 5](./images/integrations/5.png)
 
-   ![Step 5](./images/user/5.png)
+6. Click the Activate link in the grid that corresponds to the newly-created integration.
 
-6. *goto* System > All users
+   ![Step 6](./images/integrations/6.png)
 
-   ![Step 6](./images/user/6.png)
+7. Click Allow
 
-7. Click on `Add New User` button
+   ![Step 7](./images/integrations/7.png)
 
-   ![Step 7](./images/user/7.png)
+8. A dialog similar to the following displays: 
 
-8. Enter username, password and other details in 'User Info' tab
+   ![Step 8](./images/integrations/8.png)
 
-   ![Step 8](./images/user/8.png)
-
-9. Select newly created user role(Ex. mobile) in 'User Role' tab
-
-   ![Step 9](./images/user/9.png)
-
-10. Save User
-
-   ![Step 10](./images/user/10.png)
+9. Copy the `Access Token` value and click on `Done` button.
 
 <hr/>
 
@@ -58,7 +50,7 @@
 
    ![Step 3](./images/cms_block/3.png)
 
-> Note: The images `wysiwyg/home/banner1.jpg`, `wysiwyg/home/banner2.jpg`, `wysiwyg/home/banner3.jpg` were upload in magento manually before this step
+> Note: The images `wysiwyg/home/home-main.jpg`, `wysiwyg/home/home-t-shirts.jpg`, `wysiwyg/home/home-eco.jpg` were upload in magento manually before this step
 > and category id `30` and `31` are actual category id
 4. save your block 
 
@@ -88,7 +80,7 @@
 
    ![Step 3](./images/installation/3.png)
 
-4. Replace username and password in `magento.js` with above created username and password
+4. Replace `access_token` parameter in `magento.js` to Access Token from Integration you created.
 
    ![Step 4](./images/installation/4.png)
 
