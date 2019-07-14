@@ -88,7 +88,7 @@
 
    ![Step 5](./images/installation/5.png)
 
-5. Run the project
+6. Run the project
 
     ```bash
     # for iOS
