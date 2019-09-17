@@ -16,8 +16,11 @@ Run debug build
 > import androidx.core.util.Pools;
 > ``` 
 > do this
+>
 > 2.1 run this command `npm uninstall react-native-gesture-handler`
+>
 > 2.2 after that run `npm install react-native-gesture-handler@1.1.0`
+>
 > then try again
 
 Run release build
