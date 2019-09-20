@@ -13,6 +13,7 @@
    ![Step 3](./images/integrations/3.png)
 
 4. Select Resource Access to 'All' under 'API' tab
+> (NOTE: it is only for a quick start, for production you have to allow only resources required by the app)
 
    ![Step 4](./images/integrations/4.png)
 
