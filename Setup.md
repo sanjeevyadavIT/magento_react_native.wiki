@@ -77,7 +77,7 @@
     npm install
     ```
 
-3. Change Magento base url to your magento website url in `src/config/magento.js`
+3. Change Magento base url to your magento website url in [`config/magento.js`](../../blob/develop/config/magento.js)
 
    ![Step 3](./images/installation/3.png)
 
