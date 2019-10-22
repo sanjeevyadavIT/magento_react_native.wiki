@@ -1,3 +1,5 @@
+> **Note** If you don't have a Magento Website, just follow Step No. 1, 2 & 6 from [Installing](#installing) instructions.
+
 ### 1. Create new integration token in Magento Admin to receive store data in API
 
 1. *goto* System > integrations
@@ -63,7 +65,7 @@
 
 <hr/>
 
-### 3. Installing
+### <a name="installing"></a>3. Installing
 
 1. Get the code
 
@@ -75,6 +77,9 @@
 
     ```bash
     npm install
+    # only for iOS
+    cd ios
+    pod install
     ```
 
 3. Change Magento base url to your magento website url in [`config/magento.js`](../../blob/develop/config/magento.js)
