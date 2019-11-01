@@ -49,12 +49,13 @@
 
    ![Step 2](./images/cms_block/2.png)
 
-3. Put your config inside `Content` section ([config sample](https://github.com/alexakasanjeev/magento_react_native/blob/develop/src/config/cms_block_config.json))
+3. Put your config inside `Content` section ([config sample](../blob/develop/config/cms_block_config.json))
 
    ![Step 3](./images/cms_block/3.png)
 
 > Note: The images `wysiwyg/home/home-main.jpg`, `wysiwyg/home/home-t-shirts.jpg`, `wysiwyg/home/home-eco.jpg` were upload in magento manually before this step
-> and category id `30` and `31` are actual category id
+> and category id `30` and `31` are actual category id from the website
+
 4. save your block 
 
    ![Step 4](./images/cms_block/4.png)
