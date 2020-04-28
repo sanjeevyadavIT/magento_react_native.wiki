@@ -1,4 +1,4 @@
-> **Note** If you don't have a Magento Website, just follow Step No. 1, 2 & 6 from [Installing](#installing) instructions.
+> **Note** You need to have a Magento Website, in order to run the app
 
 ### 1. Create new integration token in Magento Admin to receive store data in API
 
