@@ -106,3 +106,9 @@
     # for android
     react-native run-android
     ```
+
+### 4. Increase customer session expiry time
+
+By default, customer token generated when user login is valid for 1 hour. You can change these values from **Admin by selecting Stores > Settings > Configuration > Services > OAuth > Access Token Expiration.**
+
+> Set it to 168 hours(7 days)
